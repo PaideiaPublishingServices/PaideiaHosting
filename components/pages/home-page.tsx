@@ -279,7 +279,7 @@ export function HomePage({ locale, t, posts }: HomePageProps) {
               data-style-alignment="center"
             >
               <a 
-                href="https://www.trustpilot.com/review/paideiastudio.net" 
+                href="https://es.trustpilot.com/review/paideiastudio.net" 
                 target="_blank" 
                 rel="noopener noreferrer"
               >
