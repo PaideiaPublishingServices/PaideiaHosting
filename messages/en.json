@@ -1096,6 +1096,34 @@
       "imageAlt": "Paideia Hosting",
       "photoCredit": "Photo by NASA on Unsplash"
     },
+    "credentials": {
+      "label": "Credentials",
+      "items": [
+        "Crossref Sponsor · Latin America, the Caribbean & Spain",
+        "SciELO México accredited",
+        "Budapest Open Access Initiative",
+        "San Francisco DORA signatory",
+        "Powered by AWS"
+      ]
+    },
+    "stats": [
+      {
+        "value": "2015",
+        "label": "Working with academic publishers since"
+      },
+      {
+        "value": "100+",
+        "label": "Institutions in Latin America and Spain"
+      },
+      {
+        "value": "AWS",
+        "label": "Infrastructure, with the region of your choice for VPS"
+      },
+      {
+        "value": "24/7",
+        "label": "AI assistance, plus expert support in business hours"
+      }
+    ],
     "domain": {
       "title": "Find Your Perfect Domain",
       "subtitle": "Start your academic project with the right domain name"
@@ -1150,18 +1178,74 @@
         }
       }
     },
+    "standards": {
+      "title": "Built on Open Standards",
+      "subtitle": "Your journals, books and repositories speak the language of the global scholarly infrastructure.",
+      "items": [
+        {
+          "title": "DOI & Crossref",
+          "description": "DOI registration and metadata deposit straight from OJS and OMP."
+        },
+        {
+          "title": "OAI-PMH",
+          "description": "Content harvestable by aggregators and discovery services such as BASE and OpenAIRE."
+        },
+        {
+          "title": "JATS XML",
+          "description": "Full-text XML for SciELO, PubMed Central and long-term preservation."
+        },
+        {
+          "title": "ORCID",
+          "description": "Verified author identities through the ORCID integration."
+        },
+        {
+          "title": "COUNTER R5",
+          "description": "Standardized usage statistics in OJS 3.4 and later."
+        },
+        {
+          "title": "Google Scholar",
+          "description": "Citation metadata on every article page, ready to be indexed."
+        }
+      ]
+    },
     "features": {
       "title": "Why Choose Paideia Hosting?",
       "description": "We understand the unique needs of academic institutions and provide specialized solutions to meet them. Powered by Paideia Publishing Services and enriched by the expertise from Paideia Studio, Paideia Editorial, and LatArXiv environments.",
       "items": [
         "Specialized in academic applications",
+        "Hosted on AWS, with the region of your choice for VPS",
         "24/7 AI assistance via WhatsApp, plus expert support during business hours",
+        "Offices in Córdoba (Argentina) and Wilmington (Delaware, USA)",
         "Regular backups and security updates",
-        "Optimized for academic workflows",
         "Scalable solutions for growing institutions"
       ],
       "learnMore": "Learn More",
       "imageAlt": "Paideia Hosting Features"
+    },
+    "studio": {
+      "eyebrow": "Paideia ecosystem",
+      "title": "Beyond Hosting: Paideia Studio",
+      "subtitle": "Our sister company handles the editorial side: identifiers, markup, indexing and training for academic publishers.",
+      "items": [
+        {
+          "title": "Crossref membership & DOI",
+          "description": "Crossref Sponsor for Latin America, the Caribbean and Spain. Includes iThenticate similarity checking."
+        },
+        {
+          "title": "XML-JATS & galleys",
+          "description": "JATS markup accredited by SciELO México, with HTML, PDF and ePub output."
+        },
+        {
+          "title": "Indexing support",
+          "description": "Policies, metadata and editorial practices reviewed for DOAJ, Scopus, SciELO and Latindex."
+        },
+        {
+          "title": "Training",
+          "description": "Live and custom courses on OJS, Crossref, XML-JATS and indexing."
+        }
+      ],
+      "cta": "Visit Paideia Studio",
+      "note": "Site in Spanish"
     },
     "testimonials": {
       "title": "Trusted by Academic Institutions",
@@ -1170,20 +1254,33 @@
         {
           "quote": "We have been working with Paideia from Spain for a few months now.\n                We are delighted with the service. Despite the time difference, they always respond very quickly, they are agile in the resolution of requests and development of the work.\n                The truth is, there couldn't be a better service. We trust their judgment (...)",
           "author": "Carolina Murabe",
-          "institution": "Asociación Española de Personalismo"
+          "institution": "Asociación Española de Personalismo",
+          "country": "Spain"
         },
         {
           "quote": "In Paideia Studio they are always very attentive and very quick to answer any questions that may arise regarding editorial issues. They give you personalized attention to your situation. I highly recommend them!",
           "author": "Elias Ruiz Hernandez",
-          "institution": "Instituto Tecnológico Superior del Oriente del Estado de Hidalgo"
+          "institution": "Instituto Tecnológico Superior del Oriente del Estado de Hidalgo",
+          "country": "Mexico"
         },
         {
           "quote": "We have worked with Paideia Studio in the migration of our Journals Portal in OJS 2 to the latest version of this software. It is a portal with a lot of content and all the information was migrated perfectly. They also provided us with access to training courses for our editors (...)",
           "author": "Claudia Fernandez",
-          "institution": "Universidad Católica Argentina"
+          "institution": "Universidad Católica Argentina",
+          "country": "Argentina"
         }
       ],
-      "trustpilot": "Trustpilot"
+      "trustpilot": "Trustpilot",
+      "translatedNote": "Testimonials translated from Spanish."
+    },
+    "clients": {
+      "title": "Institutions working with the Paideia ecosystem"
+    },
+    "blog": {
+      "title": "From the Blog",
+      "subtitle": "Guides on academic hosting, migrations and infrastructure.",
+      "readMore": "Read article",
+      "viewAll": "All articles"
     },
     "cta": {
       "title": "Ready to Get Started?",

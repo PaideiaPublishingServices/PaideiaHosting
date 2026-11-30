@@ -5,9 +5,10 @@ interface TestimonialCardProps {
   quote: string
   author: string
   institution: string
+  country?: string
 }
 
-export function TestimonialCard({ quote, author, institution }: TestimonialCardProps) {
+export function TestimonialCard({ quote, author, institution, country }: TestimonialCardProps) {
   return (
     <Card className="flex flex-col h-full">
       <CardContent className="pt-6">
@@ -17,6 +18,7 @@ export function TestimonialCard({ quote, author, institution }: TestimonialCardP
       <CardFooter className="flex flex-col items-start mt-auto">
         <p className="font-semibold">{author}</p>
         <p className="text-sm text-gray-500 dark:text-gray-400">{institution}</p>
+        {country && <p className="text-xs uppercase tracking-wide text-primary/80 mt-1">{country}</p>}
       </CardFooter>
     </Card>
   )

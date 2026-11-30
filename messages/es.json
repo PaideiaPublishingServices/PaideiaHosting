@@ -1096,6 +1096,34 @@
       "imageAlt": "Paideia Hosting",
       "photoCredit": "Foto de NASA en Unsplash"
     },
+    "credentials": {
+      "label": "Credenciales",
+      "items": [
+        "Sponsor de Crossref · Latinoamérica, Caribe y España",
+        "Acreditados por SciELO México",
+        "Budapest Open Access Initiative",
+        "Firmantes de San Francisco DORA",
+        "Infraestructura en AWS"
+      ]
+    },
+    "stats": [
+      {
+        "value": "2015",
+        "label": "Trabajando con editoriales académicas desde"
+      },
+      {
+        "value": "+100",
+        "label": "Instituciones en Latinoamérica y España"
+      },
+      {
+        "value": "AWS",
+        "label": "Infraestructura, con la región que elijas para tu VPS"
+      },
+      {
+        "value": "24/7",
+        "label": "Asistencia con IA y soporte de especialistas en horario laboral"
+      }
+    ],
     "domain": {
       "title": "Encuentra el dominio ideal",
       "subtitle": "Comienza tu proyecto académico con el nombre de dominio adecuado"
@@ -1150,18 +1178,74 @@
         }
       }
     },
+    "standards": {
+      "title": "Construido sobre estándares abiertos",
+      "subtitle": "Tus revistas, libros y repositorios hablan el idioma de la infraestructura científica global.",
+      "items": [
+        {
+          "title": "DOI y Crossref",
+          "description": "Registro de DOI y depósito de metadatos directamente desde OJS y OMP."
+        },
+        {
+          "title": "OAI-PMH",
+          "description": "Contenido cosechable por agregadores y servicios de descubrimiento como BASE y OpenAIRE."
+        },
+        {
+          "title": "XML-JATS",
+          "description": "XML a texto completo para SciELO, PubMed Central y preservación a largo plazo."
+        },
+        {
+          "title": "ORCID",
+          "description": "Identidades de autor verificadas mediante la integración con ORCID."
+        },
+        {
+          "title": "COUNTER R5",
+          "description": "Estadísticas de uso estandarizadas en OJS 3.4 y versiones posteriores."
+        },
+        {
+          "title": "Google Scholar",
+          "description": "Metadatos de citación en cada artículo, listos para ser indexados."
+        }
+      ]
+    },
     "features": {
       "title": "¿Por qué elegir Paideia Hosting?",
       "description": "Entendemos las necesidades particulares de las instituciones académicas y ofrecemos soluciones especializadas para atenderlas. Un servicio de Paideia Publishing Services, enriquecido con la experiencia de los entornos de Paideia Studio, Paideia Editorial y LatArXiv.",
       "items": [
         "Especializados en aplicaciones académicas",
+        "Alojado en AWS, con la región que elijas para tu VPS",
         "Asistencia con IA 24/7 por WhatsApp y soporte de especialistas en horario laboral",
+        "Oficinas en Córdoba (Argentina) y Wilmington (Delaware, EE. UU.)",
         "Backups periódicos y actualizaciones de seguridad",
-        "Optimizado para los flujos de trabajo académicos",
         "Soluciones escalables para instituciones en crecimiento"
       ],
       "learnMore": "Más información",
       "imageAlt": "Características de Paideia Hosting"
+    },
+    "studio": {
+      "eyebrow": "Ecosistema Paideia",
+      "title": "Más allá del hosting: Paideia Studio",
+      "subtitle": "Nuestra empresa hermana se ocupa del lado editorial: identificadores, marcado, indexación y capacitación para editoriales académicas.",
+      "items": [
+        {
+          "title": "Membresía Crossref y DOI",
+          "description": "Sponsor de Crossref para Latinoamérica, el Caribe y España. Incluye detección de similitud con iThenticate."
+        },
+        {
+          "title": "XML-JATS y galeradas",
+          "description": "Marcado JATS acreditado por SciELO México, con salidas en HTML, PDF y ePub."
+        },
+        {
+          "title": "Acompañamiento en indexación",
+          "description": "Revisión de políticas, metadatos y prácticas editoriales para DOAJ, Scopus, SciELO y Latindex."
+        },
+        {
+          "title": "Capacitación",
+          "description": "Cursos en vivo y a medida sobre OJS, Crossref, XML-JATS e indexación."
+        }
+      ],
+      "cta": "Visitar Paideia Studio",
+      "note": ""
     },
     "testimonials": {
       "title": "La confianza de instituciones académicas",
@@ -1170,20 +1254,33 @@
         {
           "quote": "Desde España llevamos unos meses trabajando con Paideia. Estamos encantados con el servicio. A pesar de la diferencia horaria, siempre responden muy rápido y son ágiles en la resolución de solicitudes y en el desarrollo del trabajo. La verdad es que no podría haber un servicio mejor. Confiamos en su criterio (...)",
           "author": "Carolina Murabe",
-          "institution": "Asociación Española de Personalismo"
+          "institution": "Asociación Española de Personalismo",
+          "country": "España"
         },
         {
           "quote": "En Paideia Studio siempre están muy atentos y responden muy rápido cualquier duda que surja sobre cuestiones editoriales. Te brindan una atención personalizada según tu situación. ¡Los recomiendo ampliamente!",
           "author": "Elias Ruiz Hernandez",
-          "institution": "Instituto Tecnológico Superior del Oriente del Estado de Hidalgo"
+          "institution": "Instituto Tecnológico Superior del Oriente del Estado de Hidalgo",
+          "country": "México"
         },
         {
           "quote": "Trabajamos con Paideia Studio en la migración de nuestro Portal de Revistas en OJS 2 a la última versión de este software. Es un portal con muchísimo contenido y toda la información se migró perfectamente. Además, nos dieron acceso a cursos de capacitación para nuestros editores (...)",
           "author": "Claudia Fernandez",
-          "institution": "Universidad Católica Argentina"
+          "institution": "Universidad Católica Argentina",
+          "country": "Argentina"
         }
       ],
-      "trustpilot": "Trustpilot"
+      "trustpilot": "Trustpilot",
+      "translatedNote": ""
+    },
+    "clients": {
+      "title": "Instituciones que trabajan con el ecosistema Paideia"
+    },
+    "blog": {
+      "title": "Desde el blog",
+      "subtitle": "Guías sobre hosting académico, migraciones e infraestructura (artículos en inglés).",
+      "readMore": "Leer artículo",
+      "viewAll": "Todos los artículos"
     },
     "cta": {
       "title": "¿Listo para empezar?",
